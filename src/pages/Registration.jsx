@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { supabase } from '../lib/supabase'
 import { Save, UserPlus, AlertCircle } from 'lucide-react'
 import { toMyanmarNumber } from '../utils'
-import { toMyanmarNumber } from '../utils'
 
 export default function Registration() {
   const [loading, setLoading] = useState(false)
